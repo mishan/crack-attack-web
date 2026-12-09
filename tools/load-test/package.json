@@ -21,7 +21,7 @@
     "@crack-attack/core": "workspace:*",
     "@crack-attack/protocol": "workspace:*",
     "@crack-attack/server": "workspace:*",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
